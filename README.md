@@ -4,4 +4,5 @@ In order to use tensorx for your Pi CLI for a smart EU soverignty agent, you nee
 
 ## Sources:
 https://pi.dev/docs/latest/custom-provider
+
 https://docs.tensorx.ai/ai-coding-assistants/opencode
